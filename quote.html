@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadia Islam | Get a Quote</title>
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="./assets/css/style.css" rel="stylesheet" />
+  <link href="./assets/css/button-themes.css" rel="stylesheet" />
+  <link href="./assets/css/footer.css" rel="stylesheet" />
+  <link href="./assets/css/slick.css" rel="stylesheet" />
+  <link href="./assets/css/about.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Draggable.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #faf9f4; color: #222; overflow-x: hidden; }
+
+    .btn-quote { background: #d6b963; padding: 0.6rem 1.4rem; border-radius: 6px; text-decoration: none; color: #000; font-weight: 600; transition: background .3s; }
+    .btn-quote:hover { background: #b49b51; }
+
+    .arrow-animate { display: inline-block; transition: transform 0.3s ease; }
+    .btn-animate:hover .arrow-animate { transform: rotate(360deg); }
+
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding: 4rem 8%; align-items: center; }
+    .hero h2 { font-size: 2rem; margin-bottom: 1rem; }
+    .hero p { margin-bottom: 2rem; line-height: 1.6; }
+    form { display: grid; gap: 1.2rem; }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: none;
+      border-bottom: 2px solid #ccc;
+      background: transparent;
+      outline: none;
+      font-size: 0.95rem;
+      transition: border .3s;
+    }
+    input:focus, select:focus, textarea:focus { border-color: #d6b963; }
+    .submit-btn { background: #000; color: #fff; border: none; padding: 0.9rem 1.4rem; cursor: pointer; font-weight: 600; }
+    .hero img { width: 100%; border-radius: 12px; }
+
+    .contact-box {
+      background: #1d1d1d;
+      color: #fff;
+      padding: 3rem 8%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .contact-box h4 { margin-bottom: 1rem; font-size: 1rem; font-weight: 600; }
+    .contact-box p { font-size: 0.9rem; line-height: 1.5; }
+
+    @media(max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .contact-box { grid-template-columns: 1fr 1fr; }
+    }
+    @media(max-width: 600px) {
+      .contact-box { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header id="navbar">
+    <nav class="navbar-container">
+      <div class="logo">
+        <a href="./index.html" class="hover">Sadia Islam</a>
+      </div>
+      <div class="nav-links">
+        <a href="./services.html">SERVICES</a>
+        <a href="./projects.html">PROJECTS</a>
+        <a href="./about.html">ABOUT ME</a>
+        <a href="./quote.html" class="btn-quote-dark btn-animate active" aria-label="Get a quote">GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Have a project, idea, or question? Share your query, and I’ll be happy to help.</h2>
+      <p>I typically respond within 24–48 hours.</p>
+      <form>
+        <div style="display: flex; gap: 1rem;">
+          <input type="text" placeholder="First name *" required>
+          <input type="text" placeholder="Last name *" required>
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <input type="email" placeholder="Email *" required>
+          <input type="text" placeholder="Subject">
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <select>
+            <option selected>When are you looking to start?</option>
+            <option>Immediately</option>
+            <option>1-2 Weeks</option>
+            <option>1 Month</option>
+          </select>
+          <input type="text" placeholder="What do you want to build/remodel?">
+        </div>
+        <button class="submit-btn btn-read-more btn-animate flex items-center gap-2 px-4 py-2 rounded-lg font-semibold" style="width: 200px;" aria-label="Submit your project request form">
+          GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="hero-img">
+      <img style="height: 100%; max-height: 450px;" src="./assets/images/pic (2).jpg" alt="Sadia Islam working on a design project">
+    </div>
+  </section>
+
+  <!-- Contact Box -->
+  <section class="contact-box text-center">
+    <div class="contact-item">
+      <h4>Address</h4>
+      <p>Chittagong, Bangladesh</p>
+    </div>
+    <div class="contact-item">
+      <h4>Office Hours</h4>
+      <p>Monday – Friday: 9:00 AM – 6:00 PM (GMT+6)<br>Available for freelance and remote projects worldwide.</p>
+    </div>
+    <div class="contact-item">
+      <h4>Email</h4>
+      <p>sadia.islam.si42@gmail.com</p>
+    </div>
+    <div class="contact-item">
+      <h4>Phone</h4>
+      <p>+880-1881875813</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-main" style="background-color: #a78b3f; color: white; text-align: center;">
+    <div class="footer-brand mb-5" style="font-weight: 400;">SADIA ISLAM</div>
+    <div class="footer-columns">
+      <div class="footer-column">
+        <ul class="mt-5">
+          <li><a href="./services.html" style="font-weight: 400 !important; font-size: 15px !important;">SERVICES</a></li>
+          <li><a href="./projects.html" style="font-weight: 400 !important; font-size: 15px !important;">PROJECTS</a></li>
+          <li><a href="./about.html" style="font-weight: 400 !important; font-size: 15px !important;">ABOUT ME</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6 class="mb-4">ADDRESS</h6>
+        <p>CHITTAGONG, BANGLADESH</p>
+        <p>+880-1881875813</p>
+        <p>sadia.islam.si42@gmail.com</p>
+      </div>
+      <div class="footer-column socials">
+        <h6 class="mb-4">SOCIALS</h6>
+        <a style="margin-left: 105px; text-align: center;" href="https://www.facebook.com/sadia.ashraf2809">Facebook</a>
+        <a style="margin-left: 105px; text-align: center;" href="">Instagram</a>
+        <a style="margin-left: 105px; text-align: center;" href="">LinkedIn</a>
+      </div>
+      <div class="footer-column inquiries">
+        <h6 class="mb-4">INQUIRIES</h6>
+        <button class="white-button mt-5 ms-5" style="background-color: #fff; color: #af9642; border: 1px solid #af9642;padding: 12px 28px;border-radius: 12px;"
+          onmouseover="this.style.backgroundColor='#5d4e1f'; this.style.color='#fff'; this.querySelector('svg').style.transform='rotate(-360deg)'; this.querySelector('svg').style.transition='transform 0.6s ease';"
+          onmouseout="this.style.backgroundColor='#fff'; this.style.color='#af9642'; this.querySelector('svg').style.transform='rotate(0deg)';">
+          GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-inner">
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./accessibility-statement.html">Accessibility Statement</a>
+        <p class="mt-4">© 2025 Sadia Islam. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + Scroll Animations -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Header fade in
+    gsap.from("header", { y: -80, opacity: 0, duration: 1 });
+
+    // Hero section animations
+    gsap.from(".hero-text h2", { x: -80, opacity: 0, duration: 1, delay: 0.3 });
+    gsap.from(".hero-text p", { x: -80, opacity: 0, duration: 1, delay: 0.6 });
+    gsap.from(".hero-text form", { y: 50, opacity: 0, duration: 1, delay: 1 });
+    gsap.from(".hero-img img", { scale: 0.8, opacity: 0, duration: 1, delay: 0.8 });
+
+    // Contact box animation on scroll
+    gsap.from(".contact-item", {
+      scrollTrigger: { trigger: ".contact-box", start: "top 80%" },
+      y: 60,
+      opacity: 0,
+      stagger: 0.3,
+      duration: 1
+    });
+
+    // Footer animation on scroll
+    gsap.from(".footer-column", {
+      scrollTrigger: { trigger: "footer", start: "top 90%" },
+      y: 50,
+      opacity: 0,
+      stagger: 0.3,
+      duration: 1
+    });
+
+    // Floating animation for form inputs & button
+    document.querySelectorAll("input, select, textarea, .submit-btn").forEach(el => {
+      let tl = gsap.timeline({ paused: true });
+      tl.to(el, { y: -5, boxShadow: "0 8px 15px rgba(0,0,0,0.2)", duration: 0.3 });
+      el.addEventListener("mouseenter", () => tl.play());
+      el.addEventListener("mouseleave", () => tl.reverse());
+    });
+  </script>
+</body>
+</html>

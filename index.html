@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sadia Islam | Full Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./assets/css/style.css" rel="stylesheet">
+  <link href="./assets/css/button-themes.css" rel="stylesheet">
+  <link href="./assets/css/footer.css" rel="stylesheet">
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="./assets/css/slick.css" rel="stylesheet">
+  <!-- Slick CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+  <link href="https://unpkg.com/lucide-static@latest/font/lucide.css" rel="stylesheet">
+  
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .arrow-animate { display: inline-block; transition: transform 0.3s ease; }
+    .btn-animate:hover .arrow-animate { transform: rotate(360deg); }
+
+    /* --- Reusable Animations --- */
+    .fade-left { opacity: 0; transform: translateX(-100px); }
+    .slide-up { opacity: 0; transform: translateY(80px); }
+    .rotate-in { opacity: 0; transform: rotate(45deg); }
+    .counter-num { font-weight: bold; }
+    
+    /* Card hover effect */
+    .hover-card {
+      transition: all 0.3s ease;
+    }
+    .hover-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body class="bg-[#f8f7ec] text-[#222] font-sans">
+
+  <!-- Navbar -->
+  <header id="navbar" class="flex justify-between items-center px-8 py-4 bg-none text-white fixed w-full top-0 z-50">
+    <nav class="flex gap-7 py-5 items-center ml-auto">
+      <a href="./services.html" class="fade-left">SERVICES</a>
+      <a href="./projects.html" class="fade-left">PROJECTS</a>
+      <a href="./about.html" class="fade-left">ABOUT ME</a>
+      <a href="./quote.html" class="btn-quote-dark btn-animate flex items-center gap-2 px-4 py-2 rounded-full font-semibold text-black fade-left">
+        GET A QUOTE
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative h-screen flex items-center justify-center">
+    <video autoplay muted loop playsinline id="background-video" class="absolute inset-0 w-full h-full object-cover z-0">
+      <source src="./assets/images/file.mp4" type="video/mp4">
+    </video>
+    <div class="relative z-10 text-left mr-[300px]">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 text-white">Hello, I'm Sadia Islam</h1>
+      <p class="text-xl md:text-2xl mb-6 text-gray-200">Full Stack Web Developer | HTML, CSS, JS, PHP, Laravel</p>
+      <a style="width: 100%; max-width: 200px;" href="./quote.html" class="btn-quote-dark btn-animate flex items-center gap-2 px-4 py-2 rounded-full font-semibold text-black">
+        GET A QUOTE
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="py-40 px-8 md:px-20 grid md:grid-cols-2 gap-10 items-center">
+    <div class="about-text text-center">
+      <h2 class="text-3xl font-bold mb-4 fade-left">About Me</h2>
+      <p class="text-lg text-gray-700 leading-relaxed mb-4 fade-left">
+        Committed to delivering results through a detail-oriented approach, clear communication, and a passion for continuous improvement in web development.
+      </p>
+      <p class="text-gray-600 fade-left">
+        I am Sadia Islam, a full-stack web developer specializing in building high-performance, scalable web solutions. With expertise in Laravel, React, and MySQL, I deliver secure, efficient, and maintainable applications tailored to client needs. My focus is on translating business objectives into intuitive digital experiences while ensuring clean architecture, optimized performance, and long term reliability.
+      </p>
+      <a href="./about.html" class="btn-animate mt-6 bg-black text-white px-5 py-2 rounded-full flex items-center gap-2 inline-flex fade-left">
+        READ MORE 
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+    </div>
+    <img src="./assets/images/pic (1).jpg" alt="Sadia Islam" class="about-img shadow-lg mx-auto rotate-in">
+  </section>
+
+  <!-- Numbers Section -->
+  <section id="numbers-section" style="background-color: var(--color_16); padding: 100px 0;">
+    <h1 class="text-1xl font-bold numbers-heading fade-left" style="color: var(--color_47); margin-bottom: 70px; margin-left: 135px; text-transform: uppercase;">US IN NUMBERS</h1>
+    <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 justify-items-center numbers-grid">
+      <div class="rounded-xl p-8 w-64 text-center card hover-card slide-up" style="background-color: var(--color_20); color: var(--color_50);">
+        <h3 class="text-6xl font-extrabold mb-2 counter-num" data-target="12+">12+</h3>
+        <p>Projects Successfully Delivered</p>
+      </div>
+      <div class="rounded-xl p-8 w-64 text-center card hover-card slide-up" style="background-color: var(--color_20); color: var(--color_50);">
+        <h3 class="text-6xl font-extrabold mb-2 counter-num" data-target="3+">3+</h3>
+        <p>Years of Coding Experience</p>
+      </div>
+      <div class="rounded-xl p-8 w-64 text-center card hover-card slide-up" style="background-color: var(--color_20); color: var(--color_50);">
+        <h3 class="text-6xl font-extrabold mb-2 counter-num" data-target="8+">8+</h3>
+        <p>Technologies Mastered</p>
+      </div>
+      <div class="rounded-xl p-8 w-64 text-center card hover-card slide-up" style="background-color: var(--color_20); color: var(--color_50); grid-column: 1 / -1;">
+        <h3 class="text-6xl font-extrabold mb-2 counter-num" data-target="100%">100%</h3>
+        <p>Client Satisfaction Rate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-8 text-center">
+    <div class="max-w-6xl mx-auto mb-10">
+      <h2 class="proj-title fade-left" style="font-size: 25px;">Featured Projects</h2>
+      <p class="proj-sub fade-left" style="font-size: 35px;">Building Digital Solutions People Love</p>
+    </div>
+    <div class="project-slider-wrapper max-w-6xl mx-auto overflow-hidden relative">
+      <div class="project-slider flex gap-8" style="margin-left: 100px;">
+        <div class="slide"><div class="card-wrap hover-card slide-up"><img src="./assets/images/sushi.png" alt="Project 1" style="height: 100%; max-height: 500px;"></div></div>
+        <div class="slide"><div class="card-wrap hover-card slide-up"><img src="./assets/images/pic (17).png" alt="Project 2" style="height: 100%; max-height: 500px;"></div></div>
+        <div class="slide"><div class="card-wrap hover-card slide-up"><img src="./assets/images/pic (3).png" alt="Project 3" style="height: 100%; max-height: 500px;"></div></div>
+      </div>
+    </div>
+    <a href="./projects.html" class="btn-animate mt-6 bg-black text-white px-5 py-2 rounded-full flex items-center gap-2 inline-flex fade-left">
+        All Projects 
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 px-8" style="background-color: var(--color_12);">
+    <h2 class="section-title fade-left">MY SERVICES</h2>
+    <p class="services-main-title max-w-4xl text-4xl md:text-5xl font-light leading-tight mb-12 fade-left" style="color: var(--color_37);">
+      From Frontend to Backend —<br> Complete Web Development Expertise
+    </p>
+    <div class="service-grid grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="service-card hover-card slide-up"><img src="./assets/images/download (6).png" alt=""><h3>Custom Web Apps</h3><p>End-to-end web development with Laravel, React, and MySQL.</p></div>
+      <div class="service-card hover-card slide-up"><img src="./assets/images/download (7).png" alt=""><h3>Responsive Design</h3><p>Pixel-perfect, mobile-first websites with modern UI.</p></div>
+      <div class="service-card hover-card slide-up"><img src="./assets/images/responsive-design-icon-free-vector.jpg" alt=""><h3>API & Maintenance</h3><p>Integration, custom APIs, and ongoing support.</p></div>
+    </div>
+    <a style="margin-left: 600px;" href="./services.html" class="btn-animate mt-6 bg-black text-white px-5 py-2 rounded-full flex items-center gap-2 inline-flex fade-left">
+        All Services
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+  </section>
+  
+  <!-- Technologies I Work With -->
+  <section id="tech" class="py-16 px-8" style="background-color: var(--color_20); color: var(--color_50);">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-center text-sm uppercase tracking-widest opacity-90 animate-fade-in" style="animation-delay: 0s;">Technologies | Work With</p>
+      <h3 class="text-center text-xl md:text-2xl mt-2 mb-10 opacity-90 animate-fade-in" style="animation-delay: 0.1s;">Proven expertise in modern frameworks and tools.</h3>
+      <div class="flex justify-center gap-12 max-w-4xl mx-auto">
+        <div class="tech-icon  slide-up" style="animation-delay: 0.2s;">
+          <img src="./assets/images/pic (16).png" alt="MySQL" />
+        </div>
+        <div class="tech-icon  slide-up " style="animation-delay: 0.5s;">
+          <img src="./assets/images/pic (15).png" alt="Tailwind CSS" />
+        </div>
+        <div class="tech-icon  slide-up" style="animation-delay: 0.8s;">
+          <img src="./assets/images/pic (13).png" alt="GitHub" />
+        </div>
+        <div class="tech-icon  slide-up" style="animation-delay: 0.11s;">
+          <img src="./assets/images/pic (12).png" alt="Docker" />
+        </div>
+        <div class="tech-icon  slide-up" style="animation-delay: 0.14s;">
+          <img src="./assets/images/pic 1 (15).png" alt="React" />
+        </div>
+        <div class="tech-icon  slide-up" style="animation-delay: 0.17s;">
+          <img src="./assets/images/pic (14).png" alt="Laravel" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+    <!-- Footer -->
+  <footer class="footer-main" style="background-color: #a78b3f; color: white; text-align: center;">
+    <div class="footer-brand mb-5" style="font-weight: 400;">SADIA ISLAM</div>
+    <div class="footer-columns">
+      <div class="footer-column">
+        <ul class="mt-5">
+          <li><a href="./services.html" style="font-weight: 400 !important; font-size: 15px !important;">SERVICES</a></li>
+          <li><a href="./projects.html" style="font-weight: 400 !important; font-size: 15px !important;">PROJECTS</a></li>
+          <li><a href="./about.html" style="font-weight: 400 !important; font-size: 15px !important;">ABOUT ME</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6 class="mb-4">ADDRESS</h6>
+        <p>CHITTAGONG, BANGLADESH</p>
+        <p>+880-1881875813</p>
+        <p>sadia.islam.si42@gmail.com</p>
+      </div>
+      <div class="footer-column socials">
+        <h6 class="mb-4">SOCIALS</h6>
+        <a style="margin-left: 105px; text-align: center;" href="https://www.facebook.com/sadia.ashraf2809">Facebook</a>
+        <a style="margin-left: 105px; text-align: center;" href="">Instagram</a>
+        <a style="margin-left: 105px; text-align: center;" href="">LinkedIn</a>
+      </div>
+      <div class="footer-column inquiries">
+        <h6 class="mb-4">INQUIRIES</h6>
+        <button class="white-button mt-5 ms-5" style="background-color: #fff; color: #af9642; border: 1px solid #af9642;padding: 12px 28px;border-radius: 12px; "
+          onmouseover="this.style.backgroundColor='#5d4e1f'; this.style.color='#fff'; this.querySelector('svg').style.transform='rotate(-360deg)'; this.querySelector('svg').style.transition='transform 0.6s ease';"
+          onmouseout="this.style.backgroundColor='#fff'; this.style.color='#af9642'; this.querySelector('svg').style.transform='rotate(0deg)';"
+          >GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+  <div class="footer-bottom-inner">
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./accessibility-statement.html">Accessibility Statement</a>
+    <p class="mt-4">© 2025 Sadia Islam. All rights reserved.</p>
+  </div>
+</div>
+
+  </footer>
+
+  <!-- GSAP Animations -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Fade Left
+    gsap.utils.toArray(".fade-left").forEach(el => {
+      gsap.fromTo(el, {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8, scrollTrigger:{trigger: el, start: "top 85%"}});
+    });
+
+    // Slide Up
+    gsap.utils.toArray(".slide-up").forEach(el => {
+      gsap.fromTo(el, {y: 80, opacity: 0}, {y: 0, opacity: 1, duration: 1, ease:"power3.out", scrollTrigger:{trigger: el, start: "top 90%"}});
+    });
+
+    // Rotate In
+    gsap.utils.toArray(".rotate-in").forEach(el => {
+      gsap.fromTo(el, {rotation: 45, opacity: 0}, {rotation: 0, opacity: 1, duration: 1, ease:"power2.out", scrollTrigger:{trigger: el, start: "top 85%"}});
+    });
+
+    // Counter
+    ScrollTrigger.create({
+      trigger: "#numbers-section",
+      start: "top 80%",
+      once: true,
+      onEnter: () => {
+        document.querySelectorAll(".counter-num").forEach(counter => {
+          const text = counter.getAttribute("data-target") || counter.textContent.trim();
+          const match = text.match(/(\d+)(.*)/);
+          if (match) {
+            const target = parseInt(match[1], 10);
+            const suffix = match[2] || "";
+            let obj = { val: 0 };
+            gsap.to(obj, {
+              val: target,
+              duration: 2,
+              ease: "power1.out",
+              onUpdate: () => counter.textContent = Math.floor(obj.val) + suffix,
+              onComplete: () => counter.textContent = target + suffix
+            });
+          }
+        });
+      }
+    });
+
+    // Hero sequential animations
+    const heroTl = gsap.timeline();
+    heroTl.fromTo("#hero h1", {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8})
+      .fromTo("#hero p", {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8})
+      .fromTo("#hero a", {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8});
+  </script>
+</body>
+</html>

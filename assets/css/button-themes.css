@@ -1,0 +1,84 @@
+/* Button Styles */
+
+/* Dark Get a Quote Button */
+.btn-quote-dark {
+    background-color: var(--color_11); /* dark olive */
+    color: var(--color_50);
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.btn-quote-dark:hover .btn-arrow {
+    transform: rotate(314deg);
+}
+
+/* Light Get a Quote Button */
+.btn-quote-light {
+    background-color: var(--color_12); /* very light cream */
+    color: var(--color_25);
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.btn-arrow {
+  transition: transform 0.3s ease;  
+  transform: rotate(360deg) /* rotate from center */
+}
+
+/* Read More and View All Projects Button */
+.btn-read-more {
+    background-color: var(--color_2); /* near black */
+    color: var(--color_50);
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.btn-read-more:hover {
+    background-color: var(--color_25);
+}
+.btn-read-more:hover .btn-arrow {
+    transform: translateX(5px);
+}
+
+/* Arrow Icon for Buttons */
+.btn-arrow {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    transition: transform 0.3s ease;
+}
+.btn-animate:hover .btn-arrow {
+    transform: translateX(5px);
+}
+.btn-arrow {
+  transition: transform 0.3s ease; /* smooth animation */
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me - Sadia Islam</title>
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="./assets/css/style.css" rel="stylesheet" />
+  <link href="./assets/css/button-themes.css" rel="stylesheet" />
+  <link href="./assets/css/footer.css" rel="stylesheet" />
+  <link href="./assets/css/slick.css" rel="stylesheet" />
+  <link href="./assets/css/about.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <style>
+    .fade-left { opacity: 0; transform: translateX(-100px); }
+    .slide-up { opacity: 0; transform: translateY(80px); }
+    .rotate-in { opacity: 0; transform: rotate(45deg); }
+    .hover-card { transition: all 0.3s ease; }
+    .hover-card:hover { transform: scale(1.05); box-shadow: 0 12px 30px rgba(0,0,0,0.2); }
+  </style>
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <header id="navbar" class="fade-left">
+    <nav class="navbar-container">
+      <div class="logo"><a href="./index.html" class="hover">Sadia Islam</a></div>
+      <div class="nav-links">
+        <a href="./services.html" class="fade-left">SERVICES</a>
+        <a href="./projects.html" class="fade-left">PROJECTS</a>
+        <a href="./about.html" class="active fade-left">ABOUT ME</a>
+        <a href="./quote.html" class="btn-quote-dark btn-animate fade-left">
+          GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <div class="about-text">
+      <h2 class="fade-left">ABOUT ME</h2>
+      <div class="subtitle fade-left">Developer • Designer • Problem-Solver</div>
+      <p class="fade-left">
+        I am Sadia Islam, a full-stack web developer specializing in building high-performance, scalable web solutions. With expertise in Laravel, React, and MySQL, I deliver secure, efficient, and maintainable applications tailored to client needs.
+      </p>
+    </div>
+    <img src="./assets/images/pic (1).jpg" alt="Sadia Islam" class="rotate-in" />
+  </section>
+
+  <!-- Services, Experience, Accountability -->
+  <section id="additional-info" class="text-center">
+    <div class="info-card hover-card slide-up">
+      <h4 class="mb-5">MY SERVICES</h4>
+      <p>I offer end-to-end web development services, from designing responsive interfaces to building secure backend systems.</p>
+    </div>
+    <div class="info-card hover-card slide-up">
+      <h4 class="mb-5">EXPERIENCE</h4>
+      <p>With hands-on experience in full-stack development, I have successfully delivered multiple web applications and platforms.</p>
+    </div>
+    <div class="info-card hover-card slide-up">
+      <h4 class="mb-5">ACCOUNTABILITY</h4>
+      <p>I believe in transparent communication, meeting deadlines, and delivering results that align with client goals.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="text-center">
+    <h4 class="mb-5 fade-left">TESTIMONIALS</h4>
+    <h2 class="mb-5 fade-left">Client Success Stories: Hear What My Clients Say</h2>
+    <div class="testimonial-grid">
+      <div class="testi-card hover-card slide-up"><p>★★★★★</p><p>"Sadia did a fantastic job on my website. She’s incredibly talented and professional."</p><p class="author">CHRISTOPHER RAMIREZ</p></div>
+      <div class="testi-card hover-card slide-up"><p>★★★★★</p><p>"Delivered exactly what I wanted — clean, responsive design and great backend integration."</p><p class="author">MARCUS THOMPSON</p></div>
+      <div class="testi-card hover-card slide-up"><p>★★★★★</p><p>"Fast, friendly, and very skilled. Sadia exceeded my expectations with the Laravel app."</p><p class="author">PRIYA DESAI</p></div>
+      <div class="testi-card hover-card slide-up"><p>★★★★★</p><p>"Her attention to detail and code quality are top-notch. I will definitely hire her again!"</p><p class="author">AISHA PATEL</p></div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission">
+    <div class="mission-text">
+      <h5 class="mb-5 fade-left">MY MISSION</h5>
+      <h2 class="mb-5 fade-left">Clean code. Seamless experiences. Real results.</h2>
+      <p class="fade-left">My mission is to design and develop innovative, scalable, and user-friendly web solutions that empower businesses and individuals to achieve their goals.</p>
+    </div>
+    <img src="./assets/images/pic (1).png" alt="E-Learning Dashboard" class="rotate-in" />
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-main slide-up" style="background-color: #a78b3f; color: white; text-align: center;">
+    <div class="footer-brand mb-5" style="font-weight: 400;">SADIA ISLAM</div>
+    <div class="footer-columns">
+      <div class="footer-column">
+        <ul class="mt-5">
+          <li><a href="./services.html" style="font-weight: 400 !important; font-size: 15px !important;">SERVICES</a></li>
+          <li><a href="./projects.html" style="font-weight: 400 !important; font-size: 15px !important;">PROJECTS</a></li>
+          <li><a href="./about.html" style="font-weight: 400 !important; font-size: 15px !important;">ABOUT ME</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6 class="mb-4">ADDRESS</h6>
+        <p>CHITTAGONG, BANGLADESH</p>
+        <p>+880-1881875813</p>
+        <p>sadia.islam.si42@gmail.com</p>
+      </div>
+      <div class="footer-column socials">
+        <h6 class="mb-4">SOCIALS</h6>
+        <a style="margin-left: 105px; text-align: center;" href="https://www.facebook.com/sadia.ashraf2809">Facebook</a>
+        <a style="margin-left: 105px; text-align: center;" href="">Instagram</a>
+        <a style="margin-left: 105px; text-align: center;" href="">LinkedIn</a>
+      </div>
+      <div class="footer-column inquiries">
+        <h6 class="mb-4">INQUIRIES</h6>
+        <button class="white-button mt-5 ms-5" style="background-color: #fff; color: #af9642; border: 1px solid #af9642;padding: 12px 28px;border-radius: 12px; "
+          onmouseover="this.style.backgroundColor='#5d4e1f'; this.style.color='#fff'; this.querySelector('svg').style.transform='rotate(-360deg)'; this.querySelector('svg').style.transition='transform 0.6s ease';"
+          onmouseout="this.style.backgroundColor='#fff'; this.style.color='#af9642'; this.querySelector('svg').style.transform='rotate(0deg)';"
+          >GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+  <div class="footer-bottom-inner">
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./accessibility-statement.html">Accessibility Statement</a>
+    <p class="mt-4">© 2025 Sadia Islam. All rights reserved.</p>
+  </div>
+</div>
+
+  </footer>
+  <!-- GSAP Animations -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray(".fade-left").forEach(el => {
+      gsap.fromTo(el, {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8, scrollTrigger:{trigger: el, start: "top 85%"}});
+    });
+
+    gsap.utils.toArray(".slide-up").forEach(el => {
+      gsap.fromTo(el, {y: 80, opacity: 0}, {y: 0, opacity: 1, duration: 1, ease:"power3.out", scrollTrigger:{trigger: el, start: "top 90%"}});
+    });
+
+    gsap.utils.toArray(".rotate-in").forEach(el => {
+      gsap.fromTo(el, {rotation: 45, opacity: 0}, {rotation: 0, opacity: 1, duration: 1, ease:"power2.out", scrollTrigger:{trigger: el, start: "top 85%"}});
+    });
+  </script>
+</body>
+</html>

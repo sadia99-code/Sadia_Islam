@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects - Sadia Islam</title>
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="./assets/css/style.css" rel="stylesheet" />
+  <link href="./assets/css/button-themes.css" rel="stylesheet" />
+  <link href="./assets/css/footer.css" rel="stylesheet" />
+  <link href="./assets/css/slick.css" rel="stylesheet" />
+  <link href="./assets/css/about.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Draggable.min.js"></script>
+  <style>
+    .arrow-animate {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+    .btn-animate:hover .arrow-animate {
+      transform: rotate(360deg);
+    }
+
+    /* Fallback fade-in (in case JS is disabled or slow) */
+    .project-card {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+    .project-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header id="navbar">
+    <nav class="navbar-container">
+      <!-- Left side: Logo -->
+      <div class="logo">
+        <a href="./index.html" class="hover">Sadia Islam</a>
+      </div>
+    
+      <!-- Right side: Navigation links -->
+      <div class="nav-links">
+        <a href="./services.html">SERVICES</a>
+        <a href="./projects.html" class="active">PROJECTS</a>
+        <a href="./about.html">ABOUT ME</a>
+        <a href="./quote.html" class="btn-quote-dark btn-animate">
+          GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <section class="title-section">
+    <h2 style="font-size: 1.75rem;" class="proj-title">MY PROJECTS</h2>
+    <h1 class="proj-sub">Building Digital Solutions People Love</h1>
+  </section>
+
+  <!-- Projects Grid -->
+  <main>
+    <section class="projects-grid">
+      <div class="project-card"><img src="assets/images/pic (1).png" alt="E-commerce website homepage design" /></div>
+      <div class="project-card"><img src="assets/images/pic (2).png" alt="Corporate landing page project" /></div>
+      <div class="project-card"><img src="assets/images/pic (3).png" alt="Mobile app interface showcase" /></div>
+      <div class="project-card"><img src="assets/images/pic (4).png" alt="Portfolio website design project" /></div>
+      <div class="project-card"><img src="assets/images/pic (5).png" alt="Business dashboard concept" /></div>
+      <div class="project-card"><img src="assets/images/pic (6).png" alt="Creative agency website mockup" /></div>
+      <div class="project-card"><img src="assets/images/pic (7).png" alt="Personal blog layout design" /></div>
+      <div class="project-card"><img src="assets/images/pic (8).png" alt="Restaurant website concept" /></div>
+      <div class="project-card"><img src="assets/images/pic (9).png" alt="Marketing landing page project" /></div>
+      <div class="project-card"><img src="assets/images/pic (10).png" alt="Healthcare platform interface" /></div>
+      <div class="project-card"><img src="assets/images/pic (17).png" alt="Educational website UI" /></div>
+      <div class="project-card"><img src="assets/images/sushi.png" alt="Sushi restaurant branding website" /></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-main" style="background-color: #a78b3f; color: white; text-align: center;">
+    <div class="footer-brand mb-5" style="font-weight: 400;">SADIA ISLAM</div>
+    <div class="footer-columns">
+      <div class="footer-column">
+        <ul class="mt-5">
+          <li><a href="./services.html" style="font-weight: 400 !important; font-size: 15px !important;">SERVICES</a></li>
+          <li><a href="./projects.html" style="font-weight: 400 !important; font-size: 15px !important;">PROJECTS</a></li>
+          <li><a href="./about.html" style="font-weight: 400 !important; font-size: 15px !important;">ABOUT ME</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6 class="mb-4">ADDRESS</h6>
+        <p>CHITTAGONG, BANGLADESH</p>
+        <p>+880-1881875813</p>
+        <p>sadia.islam.si42@gmail.com</p>
+      </div>
+      <div class="footer-column socials">
+        <h6 class="mb-4">SOCIALS</h6>
+        <a style="margin-left: 105px; text-align: center;" href="https://www.facebook.com/sadia.ashraf2809">Facebook</a>
+        <a style="margin-left: 105px; text-align: center;" href="">Instagram</a>
+        <a style="margin-left: 105px; text-align: center;" href="">LinkedIn</a>
+      </div>
+      <div class="footer-column inquiries">
+        <h6 class="mb-4">INQUIRIES</h6>
+        <button class="white-button mt-5 ms-5" style="background-color: #fff; color: #af9642; border: 1px solid #af9642;padding: 12px 28px;border-radius: 12px; "
+          onmouseover="this.style.backgroundColor='#5d4e1f'; this.style.color='#fff'; this.querySelector('svg').style.transform='rotate(-360deg)'; this.querySelector('svg').style.transition='transform 0.6s ease';"
+          onmouseout="this.style.backgroundColor='#fff'; this.style.color='#af9642'; this.querySelector('svg').style.transform='rotate(0deg)';">
+          GET A QUOTE
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-inner">
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./accessibility-statement.html">Accessibility Statement</a>
+        <p class="mt-4">© 2025 Sadia Islam. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Register ScrollTrigger
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Animate title and subtitle
+    gsap.from(".proj-title", {
+      x: -100, opacity: 0, duration: 1, delay: 0.2
+    });
+    gsap.from(".proj-sub", {
+      x: -100, opacity: 0, duration: 1, delay: 0.5
+    });
+
+    // Animate project cards on scroll with stagger
+    gsap.utils.toArray(".project-card").forEach((card, i) => {
+      gsap.fromTo(card,
+        { y: 30, opacity: 0 },
+        {
+          y: 0, opacity: 1, duration: 0.6, ease: "ease-in-out",
+          delay: i * 0.1,
+          scrollTrigger: { trigger: card, start: "top 90%", toggleActions: "play none none none" }
+        }
+      );
+    });
+  </script>
+</body>
+</html>
