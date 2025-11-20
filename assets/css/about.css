@@ -182,3 +182,142 @@ header {
   box-shadow: #000;
 }
 
+/* Responsive Design Media Queries */
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  /* Navbar */
+  .navbar-container {
+    padding: 20px 10px;
+  }
+  .logo a {
+    font-size: 1.5rem;
+    padding-left: 10px;
+  }
+  .nav-links {
+    gap: 20px;
+  }
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  /* About Section */
+  #about {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px;
+  }
+  #about img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* Info Cards */
+  #additional-info {
+    padding: 40px 20px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Testimonials */
+  #testimonials {
+    padding: 40px 20px;
+  }
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Mission */
+  #mission {
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 20px;
+  }
+  #mission img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  /* Footer */
+  .footer-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-column.socials a,
+  .footer-column.inquiries button {
+    margin-left: 0;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* About */
+  #about {
+    gap: 30px;
+    padding: 0 40px;
+  }
+
+  /* Info Cards */
+  #additional-info {
+    padding: 50px 40px;
+  }
+
+  /* Testimonials */
+  #testimonials {
+    padding: 50px 40px;
+  }
+
+  /* Mission */
+  #mission {
+    gap: 30px;
+    padding: 50px 40px;
+  }
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+  /* About */
+  #about {
+    gap: 40px;
+    padding: 0 32px;
+  }
+
+  /* Info Cards */
+  #additional-info {
+    padding: 60px 32px;
+  }
+
+  /* Testimonials */
+  #testimonials {
+    padding: 60px 32px;
+  }
+
+  /* Mission */
+  #mission {
+    gap: 40px;
+    padding: 60px 32px;
+  }
+}
+
+/* General Responsive Fixes */
+#about img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+#mission img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.info-card {
+  padding: 20px;
+}
+
+.testi-card {
+  padding: 15px;
+}
+

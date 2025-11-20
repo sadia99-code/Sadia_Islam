@@ -2,6 +2,7 @@
 .footer-main {
   background-color: #f8f7ec;
   padding: 40px 20px;
+  margin-top: 80px;
   font-family: Arial, sans-serif;
   color: #222;
 }
@@ -87,7 +88,20 @@
   width: 100%;         /* Full width */
   max-width: none !important; /* Remove fixed width */
   flex-wrap: nowrap;
-  
+
+}
+
+/* Media Queries for Footer */
+@media (max-width: 768px) {
+  .footer-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-bottom-inner {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
 }
 
 

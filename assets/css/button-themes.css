@@ -1,84 +1,67 @@
-/* Button Styles */
-
 /* Dark Get a Quote Button */
-.btn-quote-dark {
-    background-color: var(--color_11); /* dark olive */
-    color: var(--color_50);
-    padding: 12px 28px;
-    border-radius: 12px;
+    .btn-quote-dark {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color_11);
+    color: black;
+    padding: 12px 2px;
+    width: 200px;
+    border-radius: 50px;
     font-weight: 700;
     font-size: 1rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
+    gap: 6px;
     border: none;
     cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-.btn-quote-dark:hover .btn-arrow {
-    transform: rotate(314deg);
-}
-
-/* Light Get a Quote Button */
-.btn-quote-light {
-    background-color: var(--color_12); /* very light cream */
-    color: var(--color_25);
-    padding: 12px 28px;
-    border-radius: 12px;
-    font-weight: 700;
-    font-size: 1rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-transform: uppercase;
+    text-transform: none;
     letter-spacing: 1.5px;
-    border: none;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-    box-shadow: 0 0 5px rgba(0,0,0,0.1);
-}
-.btn-arrow {
-  transition: transform 0.3s ease;  
-  transform: rotate(360deg) /* rotate from center */
-}
-
-/* Read More and View All Projects Button */
-.btn-read-more {
-    background-color: var(--color_2); /* near black */
-    color: var(--color_50);
-    padding: 12px 28px;
-    border-radius: 12px;
-    font-weight: 700;
-    font-size: 1rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    border: none;
-    cursor: pointer;
+    text-align: center;
     transition: background-color 0.3s ease;
 }
-.btn-read-more:hover {
-    background-color: var(--color_25);
-}
-.btn-read-more:hover .btn-arrow {
-    transform: translateX(5px);
+
+.btn-quote-dark:hover {
+    background-color: var(--color_16);
 }
 
-/* Arrow Icon for Buttons */
-.btn-arrow {
+
+.arrow-animate {
     display: inline-block;
     width: 16px;
     height: 16px;
     fill: currentColor;
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease; /* smooth roation */
 }
-.btn-animate:hover .btn-arrow {
-    transform: translateX(5px);
+
+.btn-quote-dark:hover .arrow-animate {
+    transform: rotate(-360deg);
 }
-.btn-arrow {
-  transition: transform 0.3s ease; /* smooth animation */
+
+/* Brown Button Theme */
+.btn-brown {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #563329;
+    color: white;
+    padding: 12px 2px;
+    width: 200px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    gap: 6px;
+    border: none;
+    cursor: pointer;
+    text-transform: none;
+    letter-spacing: 1.5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn-brown:hover {
+    background-color: #7b4a38;
+   
+}
+
+.btn-brown:hover .arrow-animate {
+    transform: rotate(-360deg);
 }

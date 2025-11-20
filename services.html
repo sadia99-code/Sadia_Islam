@@ -1,27 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Sadia Islam | Services</title>
-  <link href="./assets/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="./assets/css/style.css" rel="stylesheet" />
-  <link href="./assets/css/button-themes.css" rel="stylesheet" />
-  <link href="./assets/css/footer.css" rel="stylesheet" />
-  <link href="./assets/css/slick.css" rel="stylesheet" />
-  <link href="./assets/css/about.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link href="./assets/css/style.css" rel="stylesheet">
+  <link href="./assets/css/button-themes.css" rel="stylesheet">
+  <link href="./assets/css/footer.css" rel="stylesheet">
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="./assets/css/slick.css" rel="stylesheet">
+  <!-- Slick CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+  <link href="https://unpkg.com/lucide-static@latest/font/lucide.css" rel="stylesheet">
+
+  <!-- GSAP -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./lightbox.js"></script>
 
   <style>
+    html { scroll-behavior: smooth; }
+    .arrow-animate { display: inline-block; transition: transform 0.3s ease; }
+    .btn-animate:hover .arrow-animate { transform: rotate(360deg); }
+
+    /* --- Reusable Animations --- */
+    .fade-left { opacity: 0; transform: translateX(-100px); }
+    .slide-up { opacity: 0; transform: translateY(80px); }
+    .rotate-in { opacity: 0; transform: rotate(45deg); }
+    .counter-num { font-weight: bold; }
+
+    .fade-left.active { text-decoration: underline; }
+
+    /* Navbar Responsive */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background: #fbfbfb;
+      margin: 3px 0;
+      transition: 0.3s;
+    }
+    .nav-links {
+      display: flex;
+    }
+    @media (max-width: 768px) {
+      .hamburger {
+        display: flex;
+      }
+      .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: #f8f7ec;
+        width: 250px;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 20px 0;
+        height: calc(100vh - 70px);
+        z-index: 1001;
+      }
+      .nav-links.active {
+        right: 0;
+        display: flex !important;
+      }
+      .nav-links a {
+        margin: 10px 0;
+      }
+    }
+
     body { font-family: 'Arial', sans-serif; margin: 0; background: #f8f7ed; color: #222; }
-    .nav-links a.active { font-weight: 600; color: #d6b963; }
     .services { padding: 140px 10% 80px; max-width: 1200px; margin: 0 auto; text-align: left; }
     .services h4 { font-size: 1.75rem; font-weight: 500; letter-spacing: 2px; color: #5a512f; margin-bottom: 10px; text-transform: uppercase; opacity: 0; transform: translateY(20px);}
     .services h2 { font-size: 3rem; font-weight: 300; line-height: 1.2; margin-bottom: 40px; color: #222; opacity: 0; transform: translateY(20px);}
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
     .card {
-      background: #857848; color: #fefde6; padding: 30px 25px 25px 25px;
+      background: #563329; color: #fefde6; padding: 30px 25px 25px 25px;
       border-radius: 12px; min-height: 220px; text-align: center;
       opacity: 0; transform: translateY(50px);
       box-shadow: 0 4px 8px rgba(0,0,0,0.15);
@@ -32,24 +94,49 @@
     .card p { font-size: 0.95rem; color: #ddd; line-height: 1.5; }
   </style>
 </head>
-<body>
+<body class="bg-[#f8f7ec] text-[#222] font-sans">
 
-<header id="navbar">
-  <nav class="navbar-container">
-    <div class="logo"><a href="./index.html" class="hover">Sadia Islam</a></div>
-    <div class="nav-links">
+  <!-- Navbar -->
+  <header id="navbar">
+  <nav class="flex justify-between items-center w-full px-4 md:px-8">
+      <div class="logo">
+        <a href="./index.html"><img src="./assets/images/sadialogo.png" class="h-12 w-12 md:h-16 md:w-16"></a>
+      </div>
+    <div class="nav-links mobile hidden md:flex flex-col md:flex-row items-center gap-4">
       <a href="./services.html" class="active">SERVICES</a>
       <a href="./projects.html">PROJECTS</a>
       <a href="./about.html">ABOUT ME</a>
-      <a href="./quote.html" class="btn-quote-dark btn-animate">
+      <a href="./quote.html" class="btn-quote-dark btn-animate" style="color: black;">
         GET A QUOTE
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
         </svg>
       </a>
     </div>
-  </nav>
-</header>
+    <div class="hamburger md:hidden">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative h-screen flex items-center justify-center">
+    <video autoplay muted loop playsinline id="background-video" class="absolute inset-0 w-full h-full object-cover z-0">
+      <source src="./assets/images/file.mp4" type="video/mp4">
+    </video>
+    <div class="relative z-10 text-left mr-[300px]">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 text-white">My Services</h1>
+      <p class="text-xl md:text-2xl mb-6 text-gray-200">Custom web solutions to help your business succeed</p>
+      <a href="./quote.html" class="btn-quote-dark btn-animate flex items-center gap-2 px-4 py-2 rounded-full font-semibold text-black" style="width: 230px;">
+        GET A QUOTE
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate bi bi-arrow-down-right" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
 
 <section class="services text-center">
   <h4>MY SERVICES</h4>
@@ -88,12 +175,12 @@
   </div>
 </section>
 
-<footer class="footer-main" style="background-color: #a78b3f; color: white; text-align: center;">
+  <footer class="footer-main" style="background-color: #563329; color: white; text-align: center;">
   <div class="footer-brand mb-5" style="font-weight: 400;">SADIA ISLAM</div>
   <div class="footer-columns">
     <div class="footer-column">
       <ul class="mt-5">
-        <li><a href="./services.html">SERVICES</a></li>
+        <li><a href="./services.html" class="active">SERVICES</a></li>
         <li><a href="./projects.html">PROJECTS</a></li>
         <li><a href="./about.html">ABOUT ME</a></li>
       </ul>
@@ -112,14 +199,11 @@
     </div>
     <div class="footer-column inquiries">
       <h6 class="mb-4">INQUIRIES</h6>
-      <button class="white-button mt-5 ms-5" style="background-color: #fff; color: #af9642; border: 1px solid #af9642;padding: 12px 28px;border-radius: 12px;"
-        onmouseover="this.style.backgroundColor='#5d4e1f'; this.style.color='#fff'; this.querySelector('svg').style.transform='rotate(-360deg)'; this.querySelector('svg').style.transition='transform 0.6s ease';"
-        onmouseout="this.style.backgroundColor='#fff'; this.style.color='#af9642'; this.querySelector('svg').style.transform='rotate(0deg)';">
-        GET A QUOTE
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+      <a href="./quote.html" class="btn-quote-dark btn-animate mt-5 ms-5">GET A QUOTE
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="arrow-animate" viewBox="0 0 16 16">
           <path fill-rule="evenodd" d="M14 13.5a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1 0-1h4.793L2.146 2.854a.5.5 0 1 1 .708-.708L13 12.293V7.5a.5.5 0 0 1 1 0z"/>
         </svg>
-      </button>
+      </a>
     </div>
   </div>
   <div class="footer-bottom-bar">
@@ -134,8 +218,14 @@
 <script>
 gsap.registerPlugin(ScrollTrigger);
 
-// Header animation
-gsap.from("header", { y: -80, opacity: 0, duration: 1, ease: "power3.out" });
+// Header fade in
+gsap.from("header", { y: -80, opacity: 0, duration: 1 });
+
+// Hero section sequential animations
+const heroTl = gsap.timeline();
+heroTl.fromTo("#hero h1", {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8})
+  .fromTo("#hero p", {x: -100, opacity: 0}, {x: 0, opacity: 1, duration: 0.8})
+  .fromTo("#hero a", {y: 50, opacity: 0}, {y: 0, opacity: 1, duration: 0.8}, "-=0.5");
 
 // Animate headings
 gsap.to(".services h4", { y: 0, opacity: 1, duration: 1, ease: "power3.out", delay: 0.2 });
@@ -169,6 +259,14 @@ gsap.from("footer", {
   duration: 1,
   ease: "power3.out"
 });
+
+    // Hamburger menu toggle
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
 </script>
 
 </body>
